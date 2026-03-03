@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Understanding AI - A Visual Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="images/logo.svg" alt="AI Learn Logo">
+        <span>AI <span class="gradient-text">Learn</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#topics">Topics</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#timeline">Timeline</a></li>
+        <li><a href="#demo">Interactive</a></li>
+        <li><a href="#resources">Resources</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="particles" id="particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>Understanding <span class="gradient-text">Artificial Intelligence</span></h1>
+        <p>A visual guide to the technology shaping our future. Explore the fundamentals of AI through interactive lessons and beautiful explanations.</p>
+        <a href="#about" class="btn-primary">Start Learning &darr;</a>
+      </div>
+    </div>
+    <img src="images/hero-brain.svg" alt="" class="hero-visual" aria-hidden="true">
+  </section>
+
+  <!-- About -->
+  <section class="section-alt" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text animate-on-scroll">
+          <span class="section-label">Introduction</span>
+          <h2>What is <span class="gradient-text">Artificial Intelligence</span>?</h2>
+          <p>Artificial Intelligence is the science of creating systems that can perform tasks typically requiring human intelligence. From recognizing speech to driving cars, AI is transforming every aspect of our lives.</p>
+          <p>At its core, AI learns from data. By analyzing millions of examples, AI systems discover patterns and use them to make decisions, generate content, and solve problems that were once thought to be uniquely human.</p>
+        </div>
+        <div class="about-illustration animate-on-scroll delay-2">
+          <img src="images/hero-brain.svg" alt="AI neural network illustration">
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card animate-on-scroll delay-1">
+          <div class="stat-number" data-target="1956">0</div>
+          <div class="stat-label">Year AI Was Founded</div>
+        </div>
+        <div class="stat-card animate-on-scroll delay-2">
+          <div class="stat-number" data-target="500" data-prefix="$" data-suffix="B+">0</div>
+          <div class="stat-label">Global AI Market</div>
+        </div>
+        <div class="stat-card animate-on-scroll delay-3">
+          <div class="stat-number" data-target="77" data-suffix="%">0</div>
+          <div class="stat-label">Devices Using AI</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topics -->
+  <section id="topics">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center;">
+        <span class="section-label">Core Concepts</span>
+        <h2>Explore the <span class="gradient-text">Building Blocks</span> of AI</h2>
+      </div>
+      <div class="topics-grid">
+        <div class="topic-card animate-on-scroll delay-1">
+          <img src="images/icon-neural-net.svg" alt="Neural Networks icon">
+          <h3>Neural Networks</h3>
+          <p>Inspired by the human brain, neural networks are layers of interconnected nodes that learn to recognize patterns in data.</p>
+        </div>
+        <div class="topic-card animate-on-scroll delay-2">
+          <img src="images/icon-nlp.svg" alt="NLP icon">
+          <h3>Natural Language Processing</h3>
+          <p>NLP enables machines to understand, interpret, and generate human language, powering chatbots and translation tools.</p>
+        </div>
+        <div class="topic-card animate-on-scroll delay-3">
+          <img src="images/icon-computer-vision.svg" alt="Computer Vision icon">
+          <h3>Computer Vision</h3>
+          <p>Computer vision gives machines the ability to interpret visual information from images, videos, and the physical world.</p>
+        </div>
+        <div class="topic-card animate-on-scroll delay-4">
+          <img src="images/icon-robotics.svg" alt="Robotics icon">
+          <h3>Robotics &amp; Automation</h3>
+          <p>AI-powered robots can navigate environments, manipulate objects, and perform complex physical tasks autonomously.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section-alt" id="how-it-works">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center;">
+        <span class="section-label">The Process</span>
+        <h2>How AI <span class="gradient-text">Learns</span></h2>
+      </div>
+      <div class="process-illustration animate-on-scroll">
+        <img src="images/illustration-how-ai-works.svg" alt="How AI works: Data to Training to Prediction">
+      </div>
+      <div class="steps-grid">
+        <div class="step animate-on-scroll delay-1">
+          <div class="step-number">1</div>
+          <h3>Collect Data</h3>
+          <p>AI systems are fed large amounts of data - text, images, numbers - that represent the problem to be solved.</p>
+        </div>
+        <div class="step animate-on-scroll delay-2">
+          <div class="step-number">2</div>
+          <h3>Train the Model</h3>
+          <p>The AI processes data through algorithms, adjusting its internal parameters to minimize errors and improve accuracy.</p>
+        </div>
+        <div class="step animate-on-scroll delay-3">
+          <div class="step-number">3</div>
+          <h3>Make Predictions</h3>
+          <p>Once trained, the model can analyze new, unseen data and make informed predictions or generate creative outputs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center;">
+        <span class="section-label">History</span>
+        <h2>The <span class="gradient-text">Evolution</span> of AI</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">1950</div>
+            <h3>The Turing Test</h3>
+            <p>Alan Turing proposes a test to measure machine intelligence, laying the philosophical foundation for AI.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">1956</div>
+            <h3>Dartmouth Conference</h3>
+            <p>The term "Artificial Intelligence" is coined at a workshop, marking the birth of AI as a field of study.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">1997</div>
+            <h3>Deep Blue Wins</h3>
+            <p>IBM's Deep Blue defeats world chess champion Garry Kasparov, demonstrating AI's strategic reasoning power.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2011</div>
+            <h3>Rise of Assistants</h3>
+            <p>Apple launches Siri, bringing AI-powered voice assistants into the hands of millions of consumers.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2016</div>
+            <h3>AlphaGo</h3>
+            <p>DeepMind's AlphaGo defeats the world Go champion, solving a problem once thought impossible for machines.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2022</div>
+            <h3>Generative AI Boom</h3>
+            <p>ChatGPT launches, making powerful language AI accessible to everyone and sparking a global AI revolution.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-year">2024</div>
+            <h3>Multimodal AI</h3>
+            <p>AI systems can now understand and generate text, images, audio, and video, approaching human-like versatility.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Demo -->
+  <section class="section-alt" id="demo">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center;">
+        <span class="section-label">Try It</span>
+        <h2>Train a <span class="gradient-text">Simple Model</span></h2>
+      </div>
+      <div class="demo-container animate-on-scroll">
+        <div class="demo-instructions">
+          <p><strong>How it works:</strong> Click shapes to label them (circles turn violet, squares turn cyan). Once you've labeled a few, hit "Train &amp; Predict" to see the AI classify the rest based on proximity.</p>
+        </div>
+        <div class="demo-area" id="demoArea"></div>
+        <div class="demo-controls">
+          <button class="btn-demo" id="btnGenerate">Generate Shapes</button>
+          <button class="btn-demo" id="btnTrain">Train &amp; Predict</button>
+          <button class="btn-demo" id="btnReset">Reset</button>
+        </div>
+        <div class="demo-legend">
+          <div class="legend-item">
+            <div class="legend-dot violet"></div>
+            <span>Circle (labeled)</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot cyan"></div>
+            <span>Square (labeled)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section id="resources">
+    <div class="container">
+      <div class="animate-on-scroll" style="text-align: center;">
+        <span class="section-label">Keep Going</span>
+        <h2>Continue <span class="gradient-text">Learning</span></h2>
+      </div>
+      <div class="resources-grid">
+        <div class="resource-card animate-on-scroll delay-1">
+          <div class="resource-icon">&#x1F393;</div>
+          <h3>Online Courses</h3>
+          <p>Structured learning paths from beginner to advanced, covering machine learning, deep learning, and more.</p>
+          <span class="resource-link">Explore courses &rarr;</span>
+        </div>
+        <div class="resource-card animate-on-scroll delay-2">
+          <div class="resource-icon">&#x1F4D1;</div>
+          <h3>Research Papers</h3>
+          <p>Dive into the foundational and cutting-edge research that drives AI breakthroughs and innovation.</p>
+          <span class="resource-link">Read papers &rarr;</span>
+        </div>
+        <div class="resource-card animate-on-scroll delay-3">
+          <div class="resource-icon">&#x1F6E0;</div>
+          <h3>Tools &amp; Frameworks</h3>
+          <p>Get hands-on with popular AI tools like TensorFlow, PyTorch, and Hugging Face to build your own models.</p>
+          <span class="resource-link">View tools &rarr;</span>
+        </div>
+      </div>
+      <div class="cta-block animate-on-scroll">
+        <p>The future of AI starts with <span class="gradient-text" style="font-weight: 700;">understanding it.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <span class="footer-text">&copy; 2026 AI Learn. All rights reserved.</span>
+      <span class="footer-tagline">Built with curiosity.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
